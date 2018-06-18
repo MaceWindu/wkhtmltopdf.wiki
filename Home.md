@@ -1,4 +1,4 @@
 Build howto.
 
 1. Install vagrant
-2. Run "vagrant up" from packaging/vagrant folder
+2. Run "vagrant up windows" from packaging/vagrant folder (or "vagrant up" for all environments)
