@@ -11,7 +11,7 @@ Build howto.
 ```py
         for d in ('qt', 'app', 'wkhtmltox'):
             if os.path.exists(os.path.join(tgt_dir, d)):
-                shell('rmdir \Q \S %s\app' % tgt_dir)
+                shell('rmdir \Q \S %s' % os.path.join(tgt_dir, d))
             if not os.path.exists(os.path.join(tgt_dir, d)):
                 os.makedirs(os.path.join(tgt_dir, d))
 ```
