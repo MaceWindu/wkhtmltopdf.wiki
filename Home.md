@@ -15,4 +15,11 @@ Build howto.
             if not os.path.exists(os.path.join(tgt_dir, d)):
                 os.makedirs(os.path.join(tgt_dir, d))
 ```
+1. edit vagrant build in build.py to replace touch command with echo
+```
+shell('touch %s/qt_configured' % tgt_dir)
+```
+```
+shell('echo.>%s/qt_configured' % tgt_dir)
+```
 1. run `build.py vagrant --clean --version 12 5 msvc2015-win64 PATH_TO\wkhtmltopdf`
