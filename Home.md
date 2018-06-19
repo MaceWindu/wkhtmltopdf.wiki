@@ -9,8 +9,8 @@ Build howto.
 1. rename build to build.py
 1. edit vagrant build in build.py to fix `rm -fr` to use rmdir commands
 ```py
-        shell('rmdir \Q \S ..\build\app', tgt_dir)
-        shell('rmdir \Q \S ..\build\wkhtmltox', tgt_dir)
-        shell('rmdir \Q \S ..\build\qt', tgt_dir)
+        shell('rmdir \Q \S ../build/app', tgt_dir)
+        shell('rmdir \Q \S ../build/wkhtmltox', tgt_dir)
+        shell('rmdir \Q \S ../build/qt', tgt_dir)
 ```
 1. run `build.py vagrant --clean --version 12 5 msvc2015-win64 PATH_TO\wkhtmltopdf`
