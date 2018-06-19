@@ -22,3 +22,5 @@ shell('touch %s/qt_configured' % tgt_dir)
 shell('echo.>%s/qt_configured' % tgt_dir)
 ```
 1. run `build.py vagrant --clean --version 12 5 msvc2015-win64 PATH_TO\wkhtmltopdf`
+
+build will fail trying to load winreg module, but we don't care, as it needed only for installer generation and we only need binaries
